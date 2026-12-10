@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>food.asi</title>
+  <meta name="description" content="food.asi — домашняя кухня в Алматы: манты, пельмени, самсы, вареники, национальные блюда, пироги и полуфабрикаты. Заказ через WhatsApp, самовывоз.">
+  <meta name="theme-color" content="#FAF6EE">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="food.asi">
+  <meta property="og:title" content="food.asi">
+  <meta property="og:description" content="<strong>Вкусно, как у мамы</strong><br>Всегда свежее и горячее.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%233A2B22'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23FAF6EE' font-family='Georgia,serif' font-style='italic'%3Efa%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "food.asi",
+    "description": "Домашняя кухня: готовые блюда, замороженные полуфабрикаты, выпечка и национальная кухня. Заказы на вынос.",
+    "telephone": "+77471892548",
+    "address": { "@type": "PostalAddress", "addressLocality": "Алматы", "addressCountry": "KZ" },
+    "sameAs": ["https://www.instagram.com/food.asi/", "https://2gis.kz/almaty/geo/70000001096241240"]
+  }
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5c.3 2.2 2.3 4.3 5 5l1.3-1.3-1.8-1-.8.8c-.9-.4-1.7-1.2-2.1-2.1l.8-.8-1-1.8L9 9.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="food.asi — на главную">food<span>.</span>asi</a>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#home" class="nav__link">Главная</a>
+        <a href="#catalog" class="nav__link">Каталог</a>
+        <a href="#our-dishes" class="nav__link">Наши блюда</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+77471892548" class="icon-btn header__call" aria-label="Позвонить"><svg width="22" height="22" aria-hidden="true"><use href="#i-tel"/></svg></a>
+        <button class="icon-btn" id="cartOpen" aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 12H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="badge" id="cartBadge" hidden>0</span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="eyebrow">Домашняя кухня · Алматы</span>
+          <h1>Домашняя кухня</h1>
+          <p class="hero__lead"><strong>Вкусно, как у мамы</strong><br>Всегда свежее и горячее.</p>
+          <div class="hero__cta">
+            <a href="#catalog" class="btn btn--primary">Перейти в каталог</a>
+            <a href="#" class="btn btn--ghost js-wa">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M9 9.5c.3 2.2 2.3 4.3 5 5l1.3-1.3-1.8-1-.8.8c-.9-.4-1.7-1.2-2.1-2.1l.8-.8-1-1.8L9 9.5Z" fill="currentColor" stroke="none"/></svg>
+              Заказать в WhatsApp
+            </a>
+            <a href="tel:+77471892548" class="btn btn--call"><svg width="18" height="18" aria-hidden="true"><use href="#i-tel"/></svg> Позвонить</a>
+          </div>
+          <ul class="hero__facts">
+            <li><b>11</b> категорий</li>
+            <li><b>46</b> позиций</li>
+            <li><b>Ручная</b> работа</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="perks">
+      <div class="container perks__grid">
+        <div class="perk reveal"><span class="perk__ico">🏡</span><div><b>Домашняя кухня</b><small>Готовим дома, не в зале кафе</small></div></div>
+        <div class="perk reveal"><span class="perk__ico">🌿</span><div><b>Натуральные продукты</b><small>Свежие ингредиенты</small></div></div>
+        <div class="perk reveal"><span class="perk__ico">🤲</span><div><b>Ручная работа</b><small>Лепим и печём вручную</small></div></div>
+        <div class="perk reveal"><span class="perk__ico">🛍️</span><div><b>Заказ на вынос</b><small>Заберёте сами или вызовете курьера</small></div></div>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Каталог</span>
+          <h2>Что мы готовим</h2>
+          <p>Выберите блюда, укажите количество — и оформите заказ в WhatsApp за минуту.</p>
+        </div>
+
+        <div class="tools reveal">
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.500"/><path d="m20 20-4-4"/></svg>
+            <input type="search" id="search" placeholder="Поиск: манты, самсы, пирог…" autocomplete="off" aria-label="Поиск товаров">
+          </label>
+          <div class="chips" id="chips" role="tablist" aria-label="Категории"></div>
+        </div>
+
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="grid" id="grid"></div>
+        <div class="empty" id="empty" hidden>
+          <p>Ничего не найдено. Попробуйте другое слово или сбросьте фильтр.</p>
+          <button class="btn btn--ghost" id="reset">Сбросить фильтры</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ФОТОГАЛЕРЕЯ ОТДЕЛЬНО ОТ КАТАЛОГА -->
+    <section class="section dish-gallery" id="our-dishes">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Фото нашей кухни</span>
+          <h2>Наши блюда</h2>
+        </div>
+        <div class="dish-gallery__grid">
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0021.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0022.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0023.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0024.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0025.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0026.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0027.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0028.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0029.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0030.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0031.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0032.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0033(1).jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0033.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0034.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0035.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0036.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0037.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0038.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0039.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0040.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0041.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0042.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0043.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0044.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0045.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0046.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0047.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0048.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0049.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0050.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0051.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0052.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0053.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0054.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0055.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0056.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0057.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0058.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0059.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0060.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0061.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0062.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0063.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0064.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0065.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0066.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0067.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0068.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0069.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0070.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0071.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0072.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0073.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0074.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0075.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0076.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0077.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0078.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0079.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0080.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0081.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0082.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0083.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0084.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0085.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0086.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0087.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0088.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0089.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0090.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0091.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0092.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0093.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0094.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0095.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0096.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0097.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0098.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0099.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0100.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0101.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0102.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0103.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0104.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0105.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0106.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0107.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0108.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0109.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0110.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0111.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+          <figure class="dish-gallery__item"><img src="assets/gallery/IMG-20261209-WA0112.jpg" alt="Блюдо домашней кухни" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="section section--tint" id="about">
+      <div class="container about">
+        <div class="about__text reveal">
+          <span class="eyebrow">О нашей кухне</span>
+          <h2>Готовим так, как для своей семьи</h2>
+          <p>food.asi — это домашняя кухня: мы лепим манты и пельмени, печём самсы и пироги, готовим национальные блюда и полуфабрикаты, которые удобно держать в морозилке. Здесь нет ресторанного зала — только еда, приготовленная вручную и с вниманием к вкусу.</p>
+          <p>Заказывайте готовые блюда к столу или замороженные полуфабрикаты впрок. Всё, что вы видите в каталоге, можно забрать самому или отправить своим курьером (Яндекс, inDrive) — подтвердим наличие и время в WhatsApp.</p>
+        </div>
+        <ol class="steps reveal">
+          <li><b>Выберите блюда</b><span>Добавьте позиции в корзину, укажите вес или количество.</span></li>
+          <li><b>Нажмите «Купить»</b><span>Корзина посчитает сумму заказа.</span></li>
+          <li><b>Отправьте в WhatsApp</b><span>Откроется чат с готовым списком заказа — останется нажать «Отправить».</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Контакты</span>
+          <h2>Свяжитесь с нами</h2>
+          <p>Отвечаем в WhatsApp. Уточним наличие, сроки и цену. Своей доставки нет: заберите сами или вызовите курьера.</p>
+        </div>
+        <div class="contacts contacts--icons">
+          <a href="#" class="contact-card js-wa reveal" aria-label="Открыть WhatsApp" title="WhatsApp">
+            <span class="brand brand--wa"><svg width="32" height="32" aria-hidden="true"><use href="#i-wa"/></svg></span>
+          </a>
+          <a href="tel:+77471892548" class="contact-card reveal" aria-label="Позвонить" title="Позвонить">
+            <span class="brand brand--tel"><svg width="32" height="32" aria-hidden="true"><use href="#i-tel"/></svg></span>
+          </a>
+          <a href="https://www.instagram.com/food.asi/" target="_blank" rel="noopener" class="contact-card reveal" aria-label="Открыть Instagram" title="Instagram">
+            <span class="brand brand--ig"><svg width="32" height="32" aria-hidden="true"><use href="#i-ig"/></svg></span>
+          </a>
+          <a href="https://2gis.kz/almaty/geo/70000001096241240" target="_blank" rel="noopener" class="contact-card reveal" aria-label="Открыть 2GIS" title="2GIS">
+            <span class="brand brand--gis"><svg width="32" height="32" aria-hidden="true"><use href="#i-map"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#home" class="logo logo--light">food<span>.</span>asi</a>
+        <p>Вкусная домашняя кухня: манты, пельмени, выпечка, национальные блюда и полуфабрикаты.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <a href="tel:+77471892548">+7 747 189 2548</a>
+        <div class="socials">
+          <a class="soc brand--wa js-wa" href="#" aria-label="WhatsApp" title="WhatsApp"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg></a>
+          <a class="soc brand--ig" href="https://www.instagram.com/food.asi/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg width="22" height="22" aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a class="soc brand--gis" href="https://2gis.kz/almaty/geo/70000001096241240" target="_blank" rel="noopener" aria-label="2GIS" title="2GIS"><svg width="22" height="22" aria-hidden="true"><use href="#i-map"/></svg></a>
+          <a class="soc brand--tel" href="tel:+77471892548" aria-label="Позвонить" title="Позвонить"><svg width="22" height="22" aria-hidden="true"><use href="#i-tel"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">© <span id="year"></span> food.asi · Алматы</div>
+  </footer>
+
+  <!-- Плавающая кнопка WhatsApp -->
+  <div class="fab">
+    <a href="tel:+77471892548" class="fab__btn fab__btn--call" aria-label="Позвонить"><svg width="26" height="26" aria-hidden="true"><use href="#i-tel"/></svg></a>
+    <a href="#" class="fab__btn fab__btn--wa js-wa" aria-label="Написать в WhatsApp"><svg width="28" height="28" aria-hidden="true"><use href="#i-wa"/></svg></a>
+  </div>
+
+  <!-- Корзина -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Корзина">
+    <div class="drawer__head">
+      <h3>Корзина</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Закрыть корзину">✕</button>
+    </div>
+    <div class="drawer__body" id="cartList"></div>
+    <div class="drawer__foot">
+      <div class="receive">
+        <span class="receive__label">Как заберёте заказ</span>
+        <div class="receive__opts" role="radiogroup" aria-label="Способ получения">
+          <label><input type="radio" name="receive" value="Заберу сам (самовывоз)" checked><span>Заберу сам</span></label>
+          <label><input type="radio" name="receive" value="Вызову курьера Яндекс"><span>Курьер Яндекс</span></label>
+          <label><input type="radio" name="receive" value="Вызову курьера inDrive"><span>Курьер inDrive</span></label>
+        </div>
+      </div>
+      <div class="total"><span>Итого</span><b id="cartTotal">0 ₸</b></div>
+      <p class="note" id="cartNote" hidden>В заказе есть позиции «от» — цену по ним уточним в WhatsApp.</p>
+      <button class="btn btn--wa btn--block" id="checkoutBtn"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg> Купить в WhatsApp</button>
+      <button class="link-btn" id="clearCart">Очистить корзину</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
